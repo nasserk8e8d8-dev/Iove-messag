@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رسالة حب 🌹</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            background-color: #fff0f5;
+            text-align: center;
+            padding: 20px;
+        }
+        #rose {
+            width: 200px;
+            animation: fadeIn 2s ease-in-out;
+        }
+        #message {
+            margin-top: 20px;
+            font-size: 20px;
+            color: #ff0066;
+            opacity: 0;
+            animation: showText 5s forwards 2s;
+            line-height: 1.6;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.5);}
+            to { opacity: 1; transform: scale(1);}
+        }
+
+        @keyframes showText {
+            to { opacity: 1;}
+        }
+    </style>
+</head>
+<body>
+    <img id="rose" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Rose_flower_01.jpg/320px-Rose_flower_01.jpg" alt="وردة جميلة">
+    <p id="message">
+        بحبك اوي اوي اوي يعمري ودنيتي وقلبي وحياتي  
+        انتي محور حياتي دي الي بتعب عشانها ونفسي تبقي حلالي  
+        نفسي بتحبك وروحي وعقلي ساكنين ودايبين جواكي  
+        كل ما بسمع صوتك ببقي فرحان اوي  
+        انتي أمي وصحبتي وبنتي وروحي وأم عيالي إن شاءالله  
+        وكل حاجة حلوة ليا ربنا يديمك.  
+        ليا يا أعز حد علي قلبي ده ❤️
+    </p>
+</body>
+</html>
